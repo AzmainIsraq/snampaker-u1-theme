@@ -9,6 +9,8 @@ It is plain HTML/CSS/JS: no build step, no server, no network. Every printer val
 |---|---|---|
 | ![Files](screenshots/files.png) | ![Print](screenshots/print.png) | ![Settings](screenshots/settings.png) |
 
+**Live demo:** https://azmainisraq.github.io/snampaker-u1-theme/
+
 ## Run it
 
 Open `index.html` in any modern browser. Use the page list on the left to jump between screens
